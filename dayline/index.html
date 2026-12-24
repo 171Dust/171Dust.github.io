@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#183c32">
+  <meta name="description" content="长线 LONGLINE —— 把想法、时间、节点与长期成长，收进同一条线里。">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="长线">
+  <meta name="dsh-design" content="app 390x844">
+  <title>长线 LONGLINE · 成长助理</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <svg id="ll-sprite" xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+    <symbol id="ic-tabler-home-outline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l-2 0l9 -9l9 9l-2 0"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7"/><path d="M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6"/></symbol>
+<symbol id="ic-tabler-calendar-outline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2v-12"/><path d="M16 3v4"/><path d="M8 3v4"/><path d="M4 11h16"/></symbol>
+<symbol id="ic-tabler-bulb-outline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h1m8 -9v1m8 8h1m-15.4 -6.4l.7 .7m12.1 -.7l-.7 .7"/><path d="M9 16a5 5 0 1 1 6 0a3.5 3.5 0 0 0 -1 3a2 2 0 0 1 -4 0a3.5 3.5 0 0 0 -1 -3"/><path d="M9.7 17l4.6 0"/></symbol>
+<symbol id="ic-tabler-compass-outline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 16l2 -6l6 -2l-2 6l-6 2"/><path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"/><path d="M12 3l0 2"/><path d="M12 19l0 2"/><path d="M3 12l2 0"/><path d="M19 12l2 0"/></symbol>
+<symbol id="ic-tabler-book-outline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 19a9 9 0 0 1 9 0a9 9 0 0 1 9 0"/><path d="M3 6a9 9 0 0 1 9 0a9 9 0 0 1 9 0"/><path d="M3 6l0 13"/><path d="M12 6l0 13"/><path d="M21 6l0 13"/></symbol>
+<symbol id="ic-tabler-plus-outline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5l0 14"/><path d="M5 12l14 0"/></symbol>
+<symbol id="ic-tabler-bell-outline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 5a2 2 0 1 1 4 0a7 7 0 0 1 4 6v3a4 4 0 0 0 2 3h-16a4 4 0 0 0 2 -3v-3a7 7 0 0 1 4 -6"/><path d="M9 17v1a3 3 0 0 0 6 0v-1"/></symbol>
+<symbol id="ic-tabler-bell-ringing-outline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 5a2 2 0 0 1 4 0a7 7 0 0 1 4 6v3a4 4 0 0 0 2 3h-16a4 4 0 0 0 2 -3v-3a7 7 0 0 1 4 -6"/><path d="M9 17v1a3 3 0 0 0 6 0v-1"/><path d="M21 6.727a11.05 11.05 0 0 0 -2.794 -3.727"/><path d="M3 6.727a11.05 11.05 0 0 1 2.792 -3.727"/></symbol>
+<symbol id="ic-tabler-pencil-outline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4l10.5 -10.5a2.828 2.828 0 1 0 -4 -4l-10.5 10.5v4"/><path d="M13.5 6.5l4 4"/></symbol>
+<symbol id="ic-tabler-trash-outline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7l16 0"/><path d="M10 11l0 6"/><path d="M14 11l0 6"/><path d="M5 7l1 12a2 2 0 0 0 2 2h8a2 2 0 0 0 2 -2l1 -12"/><path d="M9 7v-3a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v3"/></symbol>
+<symbol id="ic-tabler-chevron-left-outline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6l6 6"/></symbol>
+<symbol id="ic-tabler-chevron-right-outline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6l-6 6"/></symbol>
+<symbol id="ic-tabler-clock-outline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0"/><path d="M12 7v5l3 3"/></symbol>
+<symbol id="ic-tabler-map-pin-outline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11a3 3 0 1 0 6 0a3 3 0 0 0 -6 0"/><path d="M17.657 16.657l-4.243 4.243a2 2 0 0 1 -2.827 0l-4.244 -4.243a8 8 0 1 1 11.314 0"/></symbol>
+<symbol id="ic-tabler-check-outline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5l10 -10"/></symbol>
+<symbol id="ic-tabler-x-outline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6l-12 12"/><path d="M6 6l12 12"/></symbol>
+<symbol id="ic-tabler-search-outline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"/><path d="M21 21l-6 -6"/></symbol>
+<symbol id="ic-tabler-download-outline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2 -2v-2"/><path d="M7 11l5 5l5 -5"/><path d="M12 4l0 12"/></symbol>
+<symbol id="ic-tabler-leaf-outline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21c.5 -4.5 2.5 -8 7 -10"/><path d="M9 18c6.218 0 10.5 -3.288 11 -12v-2h-4.014c-9 0 -11.986 4 -12 9c0 1 0 3 2 5h3l.014 0"/></symbol>
+<symbol id="ic-tabler-chevron-down-outline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6l6 -6"/></symbol>
+<symbol id="ic-tabler-calendar-plus-outline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12.5 21h-6.5a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v5"/><path d="M16 3v4"/><path d="M8 3v4"/><path d="M4 11h16"/><path d="M16 19h6"/><path d="M19 16v6"/></symbol>
+<symbol id="ic-tabler-alarm-outline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"/><path d="M12 10l0 3l2 0"/><path d="M7 4l-2.75 2"/><path d="M17 4l2.75 2"/></symbol>
+<symbol id="ic-tabler-flag-outline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5a5 5 0 0 1 7 0a5 5 0 0 0 7 0v9a5 5 0 0 1 -7 0a5 5 0 0 0 -7 0v-9"/><path d="M5 21v-7"/></symbol>
+<symbol id="ic-tabler-plant-outline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 15h10v4a2 2 0 0 1 -2 2h-6a2 2 0 0 1 -2 -2v-4"/><path d="M12 9a6 6 0 0 0 -6 -6h-3v2a6 6 0 0 0 6 6h3"/><path d="M12 11a6 6 0 0 1 6 -6h3v1a6 6 0 0 1 -6 6h-3"/><path d="M12 15l0 -6"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <div class="shell">
+    <!-- Desktop side rail -->
+    <aside class="sidebar" aria-label="长线导航">
+      <a class="brand" href="#today" aria-label="长线 LONGLINE 首页">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40"><rect width="40" height="40" rx="12" fill="currentColor"/><path d="M13 9v20h15" fill="none" stroke="#183c32" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="27.5" cy="11.5" r="3.3" fill="#183c32"/></svg>
+        </span>
+        <span class="brand-cn">长线</span>
+        <span class="brand-en">LONGLINE</span>
+      </a>
+
+      <nav class="side-nav" aria-label="主导航">
+        <button class="side-link is-active" type="button" data-action="go" data-tab="today">
+          <svg class="icon" aria-hidden="true"><use href="#ic-tabler-home-outline"></use></svg><span>今天</span><i class="side-marker"></i>
+        </button>
+        <button class="side-link" type="button" data-action="go" data-tab="timetable">
+          <svg class="icon" aria-hidden="true"><use href="#ic-tabler-calendar-outline"></use></svg><span>时间表</span><i class="side-marker"></i>
+        </button>
+        <button class="side-link" type="button" data-action="go" data-tab="notes">
+          <svg class="icon" aria-hidden="true"><use href="#ic-tabler-bulb-outline"></use></svg><span>想法</span><i class="side-marker"></i>
+        </button>
+        <button class="side-link" type="button" data-action="go" data-tab="growth">
+          <svg class="icon" aria-hidden="true"><use href="#ic-tabler-compass-outline"></use></svg><span>成长</span><span class="nav-badge" data-reminder-badge hidden></span><i class="side-marker"></i>
+        </button>
+        <button class="side-link" type="button" data-action="go" data-tab="learn">
+          <svg class="icon" aria-hidden="true"><use href="#ic-tabler-book-outline"></use></svg><span>学习</span><i class="side-marker"></i>
+        </button>
+      </nav>
+
+      <div class="side-note">
+        <span class="side-note-art" aria-hidden="true">
+          <svg viewBox="0 0 180 76" preserveAspectRatio="none">
+            <path d="M2 62 C 28 58, 34 28, 62 34 S 94 64, 118 42 S 148 14, 178 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="2 5"/>
+            <circle cx="62" cy="34" r="4" fill="currentColor"/>
+            <circle cx="118" cy="42" r="4" fill="currentColor"/>
+            <circle cx="178" cy="12" r="4" fill="#d8f36a"/>
+          </svg>
+        </span>
+        <p class="side-quote">“长期主义不是坚持，<br>是持续看见方向。”</p>
+        <p class="side-meta"><span class="pulse-dot"></span>数据只保存在这台设备</p>
+      </div>
+    </aside>
+
+    <div class="app-frame">
+      <main id="main" tabindex="-1">
+        <!-- ───────────── 今天 ───────────── -->
+        <section class="page is-active" id="page-today" data-page="today" aria-labelledby="todayTitle">
+          <header class="page-head today-head">
+            <div class="page-head-top">
+              <div>
+                <p class="eyebrow" id="todayEyebrow">WEDNESDAY · 12.24</p>
+                <h1 class="display today-title" id="todayTitle">下午好，<br>今天也留点余裕。</h1>
+              </div>
+              <button class="btn btn--outline head-cta" type="button" data-action="open-note-new">
+                <svg class="icon" aria-hidden="true"><use href="#ic-tabler-plus-outline"></use></svg><span>记一笔</span>
+              </button>
+            </div>
+          </header>
+
+          <div class="today-layout">
+            <section class="today-hero" id="todayHero" aria-label="接下来"></section>
+
+            <section class="capture-card" aria-label="闪念速记">
+              <div class="capture-head">
+                <span class="section-label"><svg class="icon" aria-hidden="true"><use href="#ic-tabler-bulb-outline"></use></svg>闪念速记</span>
+                <span class="micro" id="captureHint">想到就先接住</span>
+              </div>
+              <form id="quickCaptureForm" class="capture-form" autocomplete="off">
+                <textarea id="quickCaptureInput" rows="2" maxlength="280" aria-label="现在在想什么" placeholder="现在在想什么？先记下来，再慢慢归类。"></textarea>
+                <div class="capture-foot">
+                  <label class="select-mini">
+                    <select id="quickCaptureCategory" aria-label="想法分类"></select>
+                    <svg class="icon" aria-hidden="true"><use href="#ic-tabler-chevron-down-outline"></use></svg>
+                  </label>
+                  <button class="capture-send" type="submit" aria-label="收下这条想法">
+                    <span>收下</span>
+                    <svg class="icon" aria-hidden="true"><use href="#ic-tabler-check-outline"></use></svg>
+                  </button>
+                </div>
+              </form>
+            </section>
+
+            <section class="card today-rhythm" id="todayRhythm" aria-label="今日节奏"></section>
+            <section class="card today-milestones" id="msPreview" aria-label="重要节点"></section>
+          </div>
+        </section>
+
+        <!-- ───────────── 时间表 ───────────── -->
+        <section class="page" id="page-timetable" data-page="timetable" aria-labelledby="ttTitle" hidden>
+          <header class="page-head">
+            <div class="page-head-top">
+              <div>
+                <p class="eyebrow">WEEKLY RHYTHM</p>
+                <h1 class="display" id="ttTitle">时间表<span class="head-stop">.</span></h1>
+              </div>
+              <button class="btn btn--dark head-cta" type="button" data-action="open-event-new">
+                <svg class="icon" aria-hidden="true"><use href="#ic-tabler-plus-outline"></use></svg><span>新建事项</span>
+              </button>
+            </div>
+            <p class="head-sub">横轴是日子，纵轴是时间。别忘了，重要的事值得一段候场。</p>
+          </header>
+          <div id="ttContent"></div>
+        </section>
+
+        <!-- ───────────── 想法 ───────────── -->
+        <section class="page" id="page-notes" data-page="notes" aria-labelledby="notesTitle" hidden>
+          <header class="page-head">
+            <div class="page-head-top">
+              <div>
+                <p class="eyebrow">THOUGHT GARDEN</p>
+                <h1 class="display" id="notesTitle">想法<span class="head-stop">.</span></h1>
+              </div>
+              <button class="btn btn--dark head-cta" type="button" data-action="open-note-new">
+                <svg class="icon" aria-hidden="true"><use href="#ic-tabler-plus-outline"></use></svg><span>写一条</span>
+              </button>
+            </div>
+            <p class="head-sub">先把念头接住，再慢慢分类。这里没有未读红点，只有你留下的线索。</p>
+          </header>
+
+          <div class="notes-toolbar">
+            <label class="search-field" for="noteSearch">
+              <svg class="icon" aria-hidden="true"><use href="#ic-tabler-search-outline"></use></svg>
+              <input id="noteSearch" type="search" placeholder="搜索想法…" autocomplete="off" enterkeyhint="search">
+              <button class="search-clear" id="noteSearchClear" type="button" aria-label="清除搜索" hidden>
+                <svg class="icon" aria-hidden="true"><use href="#ic-tabler-x-outline"></use></svg>
+              </button>
+            </label>
+          </div>
+          <div class="category-row" id="categoryChips" role="group" aria-label="想法分类"></div>
+          <div class="notes-meta">
+            <span id="notesMeta"></span>
+            <span class="notes-sort">最新在前</span>
+          </div>
+          <div class="notes-board" id="notesBoard"></div>
+        </section>
+
+        <!-- ───────────── 成长 ───────────── -->
+        <section class="page" id="page-growth" data-page="growth" aria-labelledby="growthTitle" hidden>
+          <header class="page-head">
+            <div class="page-head-top">
+              <div>
+                <p class="eyebrow">LONG VIEW</p>
+                <h1 class="display" id="growthTitle">成长<span class="head-stop">.</span></h1>
+              </div>
+              <button class="btn btn--dark head-cta" type="button" data-action="open-goal-new">
+                <svg class="icon" aria-hidden="true"><use href="#ic-tabler-plus-outline"></use></svg><span>新主线</span>
+              </button>
+            </div>
+            <p class="head-sub">把想成为的样子，拆成今天走得动的一步。也把重要的日子，提前放在心上。</p>
+          </header>
+
+          <div id="growthOverview" class="growth-overview"></div>
+          <div class="growth-layout">
+            <section class="growth-goals" aria-labelledby="goalsHeading">
+              <div class="sec-head">
+                <div class="sec-title"><span class="sec-no">01</span><h2 class="display" id="goalsHeading">长期主线</h2></div>
+                <span class="sec-meta" id="goalsMeta"></span>
+              </div>
+              <div class="goal-list" id="goalList"></div>
+            </section>
+            <section class="growth-nodes" aria-labelledby="nodesHeading">
+              <div class="sec-head">
+                <div class="sec-title"><span class="sec-no">02</span><h2 class="display" id="nodesHeading">重要节点</h2></div>
+                <div class="node-tools">
+                  <button class="mini-btn" type="button" data-action="open-reminder-settings" aria-label="提醒设置">
+                    <svg class="icon" aria-hidden="true"><use href="#ic-tabler-bell-outline"></use></svg><span>提醒</span><i class="node-tools-dot" id="reminderDot" hidden></i>
+                  </button>
+                  <button class="mini-btn mini-btn--solid" type="button" data-action="open-milestone-new">
+                    <svg class="icon" aria-hidden="true"><use href="#ic-tabler-plus-outline"></use></svg><span>节点</span>
+                  </button>
+                </div>
+              </div>
+              <div class="milestone-timeline" id="milestoneList"></div>
+            </section>
+          </div>
+        </section>
+
+        <!-- ───────────── 学习 ───────────── -->
+        <section class="page" id="page-learn" data-page="learn" aria-labelledby="learnTitle" hidden>
+          <header class="page-head">
+            <div class="page-head-top">
+              <div>
+                <p class="eyebrow">LEARNING STUDIO</p>
+                <h1 class="display" id="learnTitle">学习<span class="head-stop">.</span></h1>
+              </div>
+              <button class="btn btn--dark head-cta" type="button" data-action="open-plan-new">
+                <svg class="icon" aria-hidden="true"><use href="#ic-tabler-plus-outline"></use></svg><span>新计划</span>
+              </button>
+            </div>
+            <p class="head-sub">不是囤课，是把想学会的事排进时间里。一次只推进一步，也算在走。</p>
+          </header>
+          <div id="learnContent"></div>
+        </section>
+      </main>
+
+      <!-- Mobile bottom tabs -->
+      <nav class="tabbar" aria-label="主导航">
+        <button class="tab is-active" type="button" data-action="go" data-tab="today" aria-current="page">
+          <span class="tab-ico"><svg class="icon" aria-hidden="true"><use href="#ic-tabler-home-outline"></use></svg></span><span class="tab-label">今天</span>
+        </button>
+        <button class="tab" type="button" data-action="go" data-tab="timetable">
+          <span class="tab-ico"><svg class="icon" aria-hidden="true"><use href="#ic-tabler-calendar-outline"></use></svg></span><span class="tab-label">时间表</span>
+        </button>
+        <button class="tab" type="button" data-action="go" data-tab="notes">
+          <span class="tab-ico"><svg class="icon" aria-hidden="true"><use href="#ic-tabler-bulb-outline"></use></svg></span><span class="tab-label">想法</span>
+        </button>
+        <button class="tab" type="button" data-action="go" data-tab="growth">
+          <span class="tab-ico"><svg class="icon" aria-hidden="true"><use href="#ic-tabler-compass-outline"></use></svg></span><span class="tab-label">成长</span><span class="tab-badge" data-reminder-badge hidden></span>
+        </button>
+        <button class="tab" type="button" data-action="go" data-tab="learn">
+          <span class="tab-ico"><svg class="icon" aria-hidden="true"><use href="#ic-tabler-book-outline"></use></svg></span><span class="tab-label">学习</span>
+        </button>
+      </nav>
+    </div>
+  </div>
+
+  <!-- Bottom sheet / dialog -->
+  <div class="overlay" id="overlay" hidden>
+    <button class="overlay-backdrop" type="button" tabindex="-1" data-action="close-sheet" aria-label="关闭弹层"></button>
+    <section class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" tabindex="-1">
+      <header class="sheet-head">
+        <div class="sheet-title-wrap">
+          <p class="eyebrow" id="sheetKicker">LONGLINE</p>
+          <h2 class="display" id="sheetTitle">标题</h2>
+        </div>
+        <button class="icon-btn sheet-close" type="button" data-action="close-sheet" aria-label="关闭">
+          <svg class="icon" aria-hidden="true"><use href="#ic-tabler-x-outline"></use></svg>
+        </button>
+      </header>
+      <div class="sheet-body" id="sheetBody"></div>
+      <footer class="sheet-foot" id="sheetFoot"></footer>
+    </section>
+  </div>
+
+  <!-- Tiny confirm layer -->
+  <div class="confirm-layer" id="confirmLayer" hidden>
+    <button class="overlay-backdrop" type="button" tabindex="-1" data-action="close-confirm" aria-label="取消"></button>
+    <section class="confirm-box" role="alertdialog" aria-modal="true" aria-labelledby="confirmTitle" aria-describedby="confirmText">
+      <span class="confirm-mark" aria-hidden="true">!</span>
+      <h2 class="display" id="confirmTitle">确定删除吗？</h2>
+      <p id="confirmText">删除后无法恢复。</p>
+      <div class="confirm-actions">
+        <button class="btn btn--outline" type="button" data-action="close-confirm">先留着</button>
+        <button class="btn btn--danger" type="button" id="confirmOk">删除</button>
+      </div>
+    </section>
+  </div>
+
+  <div class="toast-root" id="toastRoot" role="status" aria-live="polite"></div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,108 @@
+/* 长线 LONGLINE · design tokens
+   墨绿作骨，冷纸作底，荧光黄绿只留给“下一步”。 */
+/* dsh-fonts: noto-sans-sc noto-serif-sc | 设计台字体库（SIL OFL 1.1，免费可商用），文件在 dsh-fonts/。这段由设计台管，别手改 */
+@font-face { font-family: "Noto Sans SC"; src: url("dsh-fonts/noto-sans-sc.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Noto Serif SC"; src: url("dsh-fonts/noto-serif-sc.woff2") format("woff2"); font-weight: 200 900; font-display: swap; }
+/* /dsh-fonts */
+:root {
+  color-scheme: light;
+
+  /* foundation */
+  --bg: #f2f4ee;
+  --surface: #fdfef9;
+  --surface-2: #e9ede4;
+  --surface-3: #dfe6da;
+  --ink: #10261e;
+  --ink-2: #32463d;
+  --muted: #4f6459;
+  --faint: #5f7268;
+  --line: #dce3d8;
+  --line-strong: #c7d2c5;
+
+  /* brand */
+  --pine: #183c32;
+  --pine-2: #245345;
+  --pine-3: #37705e;
+  --lime: #d8f36a;
+  --lime-soft: #eef8c9;
+  --lime-ink: #1d2b0b;
+  --paper: #f7f8ef;
+  --danger: #a2392d;
+  --danger-soft: #fbe8e1;
+  --warning: #8a5214;
+  --warning-soft: #fff0d8;
+
+  /* event inks & fills */
+  --evt-iris-bg: #bdc7ff;
+  --evt-iris-ink: #19255f;
+  --evt-iris-solid: #7586ed;
+  --evt-butter-bg: #ffe17a;
+  --evt-butter-ink: #3f2c04;
+  --evt-butter-solid: #e7b42c;
+  --evt-peach-bg: #ffc0a8;
+  --evt-peach-ink: #4d1d0d;
+  --evt-peach-solid: #e67d5d;
+  --evt-mint-bg: #b1e1c8;
+  --evt-mint-ink: #0c3a2a;
+  --evt-mint-solid: #3d9d78;
+  --evt-lilac-bg: #e4c7f5;
+  --evt-lilac-ink: #391b4e;
+  --evt-lilac-solid: #aa75c6;
+
+  /* note category tag inks */
+  --tag-spark: #c8931c;
+  --tag-review: #d76b4c;
+  --tag-read: #3f9477;
+  --tag-learn: #667bd3;
+  --tag-life: #9f66bd;
+
+  /* semantics */
+  --success: #23664e;
+  --success-soft: #e0f1e7;
+
+  /* type */
+  --font-sans: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-display: "Noto Serif SC", "Songti SC", "SimSun", serif;
+  --font-latin: "DM Mono", "SF Mono", "Cascadia Mono", Consolas, monospace;
+
+  --text-2xs: 10px;
+  --text-xs: 12px;
+  --text-sm: 13px;
+  --text-base: 15px;
+  --text-md: 16px;
+  --text-lg: 19px;
+  --text-xl: 24px;
+  --text-2xl: 30px;
+  --text-3xl: 38px;
+  --text-4xl: 48px;
+  --text-5xl: 64px;
+
+  /* radii */
+  --r-xs: 8px;
+  --r-sm: 12px;
+  --r-md: 16px;
+  --r-lg: 22px;
+  --r-xl: 28px;
+  --r-full: 999px;
+
+  /* elevation */
+  --shadow-xs: 0 1px 1px rgba(16, 38, 30, .04), 0 2px 6px rgba(16, 38, 30, .04);
+  --shadow-sm: 0 2px 4px rgba(16, 38, 30, .04), 0 8px 20px -8px rgba(16, 38, 30, .10);
+  --shadow-md: 0 4px 10px rgba(16, 38, 30, .05), 0 20px 44px -16px rgba(16, 38, 30, .18);
+  --shadow-lg: 0 2px 6px rgba(16, 38, 30, .05), 0 28px 70px -15px rgba(10, 28, 22, .35);
+  --highlight: inset 0 1px 0 rgba(255, 255, 255, .65);
+
+  /* motion */
+  --dur-fast: 120ms;
+  --dur: 220ms;
+  --dur-sheet: 340ms;
+  --ease: cubic-bezier(.22, 1, .36, 1);
+  --ease-sheet: cubic-bezier(.32, .72, 0, 1);
+  --ease-spring: cubic-bezier(.34, 1.4, .64, 1);
+
+  /* app geometry */
+  --page-x: 20px;
+  --nav-h: 64px;
+  --safe-b: 34px;
+  --safe-t: 54px;
+}

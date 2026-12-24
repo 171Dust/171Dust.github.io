@@ -1,0 +1,18 @@
+{
+  "name": "长线 LONGLINE · 成长助理",
+  "short_name": "长线",
+  "description": "把想法、时间、重要节点与长期成长，收进同一条线里。",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "id": "./",
+  "start_url": "./index.html#today",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f2f4ee",
+  "theme_color": "#183c32",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
